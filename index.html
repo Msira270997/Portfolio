@@ -1,169 +1,686 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Alumni+Sans+Inline+One&family=New+Tegomin&family=Rubik+Wet+Paint&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Alumni+Sans+Inline+One&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="https://kit.fontawesome.com/beb591c889.js" crossorigin="anonymous"></script>
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="./style.css">
-  </head>
-  <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top opacity-0.1">
-      <div class="container">
-        <a class="navbar-brand" href="https://github.com/Msira270997" target="_blank">
-          <img src="./images/GitHub-Mark.png" alt="Logo" width="25" class="d-inline-block align-text-top">
-          Msira270997
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moisés Sira | Fullstack Developer & Tech Lead</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS CDN para renderizado instantáneo -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              cyan: '#38bdf8',
+              emerald: '#10b981',
+              dark: '#0b0f19',
+              card: '#111827',
+              border: '#1e293b'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-[#0b0f19] text-[#cbd5e1] font-sans selection:bg-[#38bdf8]/20 selection:text-[#38bdf8] antialiased">
+
+  <!-- Sticky Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-[#0b0f19]/80 border-b border-[#1e293b]">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <a href="#" class="flex items-center gap-2.5 group">
+          <div class="w-10 h-10 rounded-lg bg-[#111827] border border-[#38bdf8]/30 flex items-center justify-center text-[#38bdf8] font-mono font-bold text-lg group-hover:border-[#38bdf8] transition-colors">
+            &lt;/&gt;
+          </div>
+          <div>
+            <span class="block text-white font-bold tracking-tight text-lg leading-tight">Moisés Sira</span>
+            <span class="block text-xs font-mono text-[#64748b]">Fullstack &amp; Tech Lead</span>
+          </div>
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#intro">Intro</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#am">Sobre mi</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#proyectos">Mis proyectos</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#contacto">Contacto</a>
-            </li>
+        <a href="https://github.com/MoiSira" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono bg-[#111827] border border-[#1e293b] text-[#94a3b8] hover:text-[#38bdf8] hover:border-[#38bdf8]/40 transition-colors">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          @MoiSira
+        </a>
+      </div>
+
+      <!-- Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 font-medium text-sm">
+        <a href="#sobre-mi" class="hover:text-[#38bdf8] transition-colors">Sobre mí</a>
+        <a href="#stack" class="hover:text-[#38bdf8] transition-colors">Stack Técnico</a>
+        <a href="#proyectos" class="hover:text-[#38bdf8] transition-colors">Proyectos</a>
+        <a href="#experiencia" class="hover:text-[#38bdf8] transition-colors">Experiencia</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#contacto" class="px-5 py-2.5 rounded-lg bg-[#38bdf8] text-[#0b0f19] font-bold text-sm hover:bg-[#38bdf8]/90 transition-all shadow-lg shadow-[#38bdf8]/20">
+          Hablemos
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative pt-24 pb-20 overflow-hidden border-b border-[#1e293b]/60">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <!-- Status Badge -->
+        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#111827] border border-[#10b981]/30 text-xs font-mono text-[#10b981]">
+          <span class="w-2 h-2 rounded-full bg-[#10b981] animate-pulse"></span>
+          DISPONIBLE PARA ROLES FULLSTACK SENIOR &amp; TECH LEAD
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1]">
+          Moisés Sira <br />
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#38bdf8] to-[#10b981]">
+            Fullstack Software Developer
+          </span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-[#94a3b8] max-w-2xl leading-relaxed">
+          Ingeniero de Sistemas especializado en arquitectura backend, plataformas de pago de alta criticidad y desarrollo móvil nativo. Transformo requerimientos complejos de negocio en sistemas escalables, tolerantes a fallos y con observabilidad integral.
+        </p>
+
+        <!-- CTAs -->
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#proyectos" class="px-6 py-3 rounded-lg bg-[#38bdf8] text-[#0b0f19] font-bold text-sm flex items-center gap-2 hover:bg-[#38bdf8]/90 transition-all shadow-lg shadow-[#38bdf8]/20">
+            <span>Ver Proyectos</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </a>
+          <a href="https://github.com/MoiSira" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg bg-[#111827] border border-[#1e293b] hover:border-[#38bdf8]/40 text-white font-medium text-sm flex items-center gap-2 transition-all">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.linkedin.com/in/moises-sira" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg bg-[#111827] border border-[#1e293b] hover:border-[#38bdf8]/40 text-white font-medium text-sm flex items-center gap-2 transition-all">
+            <svg class="w-4 h-4 text-[#38bdf8]" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c-.97 0-1.75-.79-1.75-1.76s.78-1.75 1.75-1.75 1.75.78 1.75 1.75-.78 1.76-1.75 1.76m1.39 9.74v-8.37H5.07v8.37h2.78z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+
+        <!-- Metrics bar -->
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-[#1e293b]/70 font-mono">
+          <div>
+            <div class="text-2xl font-bold text-white">99.99%</div>
+            <div class="text-xs text-[#64748b] uppercase tracking-wider">Uptime SLA Target</div>
+          </div>
+          <div>
+            <div class="text-2xl font-bold text-[#38bdf8]">&lt;85ms</div>
+            <div class="text-xs text-[#64748b] uppercase tracking-wider">Avg Core Latency</div>
+          </div>
+          <div>
+            <div class="text-2xl font-bold text-[#10b981]">+5</div>
+            <div class="text-xs text-[#64748b] uppercase tracking-wider">Años de Ingeniería</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right terminal visual -->
+      <div class="lg:col-span-5">
+        <div class="rounded-xl bg-[#0a0e17] border border-[#1e293b] shadow-2xl overflow-hidden font-mono text-xs">
+          <div class="px-4 py-3 bg-[#111827] border-b border-[#1e293b] flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="w-3 h-3 rounded-full bg-red-500/80 inline-block"></span>
+              <span class="w-3 h-3 rounded-full bg-yellow-500/80 inline-block"></span>
+              <span class="w-3 h-3 rounded-full bg-green-500/80 inline-block"></span>
+              <span class="ml-2 text-slate-400 text-[11px]">pos-mesh.engine.cluster[active]</span>
+            </div>
+            <span class="text-[10px] px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-semibold">HEALTHY</span>
+          </div>
+          <div class="p-5 space-y-3 leading-relaxed text-[#94a3b8]">
+            <p class="text-slate-500">&gt; k8s rollout status deployment/fintech-payment-router</p>
+            <p class="text-emerald-400 font-semibold">READY: 12/12 pods sync • KAFKA: consumer-group [pos-acquirer] synced</p>
+            <p class="text-slate-400">DB_POOL: PostgreSQL active=48 idle=12 (wt=2.1ms)</p>
+            <p class="text-slate-400">REDIS_CACHE: 98.6% hit-rate • keyspace=2.6M</p>
+            <div class="pt-2 border-t border-[#1e293b]/60">
+              <p class="text-slate-500">// Transaction Orchestrator Logic:</p>
+              <pre class="text-[#38bdf8] font-mono text-[11px] leading-tight">
+interface TransactionPipeline {
+  route: "ISO-8583" | "REST-MULTI";
+  idempotencyKey: UUIDv7;
+  circuitBreaker: { failThreshold: 3, timeoutMs: 1500 };
+}
+// State: In-flight telemetry zero-loss verified</pre>
+            </div>
+            <div class="pt-2 flex items-center justify-between text-slate-500 text-[11px]">
+              <span>⚡ Throughput: 1,420 TPS</span>
+              <span>Node.js 22 LTS • NestJS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre Mí (#sobre-mi) -->
+  <section id="sobre-mi" class="py-24 border-b border-[#1e293b]/60">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="mb-12">
+        <div class="text-[#38bdf8] font-mono text-xs uppercase tracking-wider mb-2">[ 01. TRAYECTORIA &amp; LIDERAZGO ]</div>
+        <h2 class="text-3xl font-extrabold text-white">Sobre mí</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-16">
+        <!-- Photo/Profile Card -->
+        <div class="lg:col-span-4">
+          <div class="p-6 rounded-2xl bg-[#111827] border border-[#1e293b] text-center space-y-4">
+            <div class="relative w-36 h-36 mx-auto">
+              <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-[#38bdf8] to-[#10b981] blur-md opacity-40 animate-pulse"></div>
+              <img src="./images/my-photo.jpg" alt="Moisés Sira" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80';" class="relative w-36 h-36 rounded-full object-cover border-2 border-[#38bdf8]/40 shadow-xl" />
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">Moisés Sira</h3>
+              <p class="text-xs font-mono text-[#38bdf8]">Ingeniero de Sistemas — UNEXPO</p>
+              <p class="text-xs text-[#64748b] mt-1">Caracas, VE • Remote Global</p>
+            </div>
+            <div class="pt-3 border-t border-[#1e293b] text-xs font-mono text-slate-400">
+              ⚡ Role: Tech Lead &amp; Sr. Fullstack
+            </div>
+          </div>
+        </div>
+
+        <!-- Narrative -->
+        <div class="lg:col-span-8 space-y-5 text-[#94a3b8] leading-relaxed text-base">
+          <p>
+            Comencé mi formación profesional forjando bases sólidas en la <strong class="text-white">UNEXPO</strong>, profundizando en optimización computacional, redes y modelado relacional de datos. Rápidamente evolucioné hacia el ecosistema corporativo de ERPs y la arquitectura de soluciones críticas en fintech.
+          </p>
+          <p>
+            En el sector de pagos masivos e infraestructura transaccional, he asumido el rol de <strong class="text-white">Referente Técnico</strong>, guiando a desarrolladores en buenas prácticas de código, arquitecturas limpias (Hexagonal / Clean Architecture) y automatización de pipelines de entrega continua. Mi enfoque une la rigurosidad backend con la fluidez móvil nativa en Kotlin para terminales Android POS.
+          </p>
+          <p>
+            Promuevo activamente flujos modernos asistidos por IA (<strong class="text-[#38bdf8]">OpenCode</strong>, LLM code review pipelines) para multiplicar la velocidad de iteración sin comprometer la seguridad ni la cobertura de pruebas. Mi objetivo es simple: cero fricción técnica, máxima estabilidad y valor tangible para la organización.
+          </p>
+        </div>
+      </div>
+
+      <!-- 3 Highlight Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-xl bg-[#111827] border border-[#1e293b] hover:border-[#38bdf8]/40 transition-colors">
+          <div class="w-10 h-10 rounded-lg bg-[#38bdf8]/10 text-[#38bdf8] flex items-center justify-center font-bold mb-4 font-mono">
+            /\
+          </div>
+          <h4 class="text-base font-bold text-white mb-2">Arquitectura &amp; Liderazgo</h4>
+          <p class="text-xs text-[#94a3b8] leading-relaxed">
+            Diseño de sistemas distribuidos y microservicios resilientes. Liderazgo en code reviews exhaustivos, definición de RFCs y alineación estratégica de ingeniería con objetivos de negocio de alto impacto.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-xl bg-[#111827] border border-[#1e293b] hover:border-[#10b981]/40 transition-colors">
+          <div class="w-10 h-10 rounded-lg bg-[#10b981]/10 text-[#10b981] flex items-center justify-center font-bold mb-4 font-mono">
+            $$
+          </div>
+          <h4 class="text-base font-bold text-white mb-2">Ecosistema Fintech &amp; POS</h4>
+          <p class="text-xs text-[#94a3b8] leading-relaxed">
+            Especialización en integraciones multi-proveedor robustas, procesamiento transaccional de alta criticidad, normalización de protocolos y tolerancia a caídas de red bajo estándares financieros.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-xl bg-[#111827] border border-[#1e293b] hover:border-[#38bdf8]/40 transition-colors">
+          <div class="w-10 h-10 rounded-lg bg-[#38bdf8]/10 text-[#38bdf8] flex items-center justify-center font-bold mb-4 font-mono">
+            &lt;&gt;
+          </div>
+          <h4 class="text-base font-bold text-white mb-2">Desarrollo End-to-End</h4>
+          <p class="text-xs text-[#94a3b8] leading-relaxed">
+            Solvencia total en el ciclo de vida: desde APIs de alto rendimiento en Node.js/NestJS y SQL tuning, hasta interfaces de usuario reactivas en Angular y aplicaciones móviles nativas Android en Kotlin.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stack Tecnológico (#stack) -->
+  <section id="stack" class="py-24 border-b border-[#1e293b]/60">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="mb-12">
+        <div class="text-[#38bdf8] font-mono text-xs uppercase tracking-wider mb-2">[ 02. COMPETENCIAS TÉCNICAS ]</div>
+        <h2 class="text-3xl font-extrabold text-white">Stack Tecnológico</h2>
+        <p class="text-sm text-[#94a3b8] mt-2">Herramientas, frameworks y protocolos probados en entornos de producción transaccionales y despliegues empresariales.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Backend & APIs -->
+        <div class="p-6 rounded-xl bg-[#111827] border border-[#1e293b] space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-white">Backend &amp; APIs</h3>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-[#38bdf8]/10 text-[#38bdf8] border border-[#38bdf8]/20">CORE ENGINE</span>
+          </div>
+          <p class="text-xs text-[#94a3b8]">Microservicios escalables, orquestación asíncrona, gateways de pago y contratos REST/JSON estrictamente tipados.</p>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="tech-badge">Node.js</span>
+            <span class="tech-badge">Express</span>
+            <span class="tech-badge">NestJS</span>
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">REST APIs</span>
+            <span class="tech-badge border-emerald-500/40 text-emerald-400">Multi-proveedor</span>
+            <span class="tech-badge">Microservicios</span>
+          </div>
+        </div>
+
+        <!-- Frontend & Mobile -->
+        <div class="p-6 rounded-xl bg-[#111827] border border-[#1e293b] space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-white">Frontend &amp; Mobile</h3>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">CLIENT INTERFACES</span>
+          </div>
+          <p class="text-xs text-[#94a3b8]">Desarrollo nativo para hardware POS Android y portales de administración interactivos con control granular de estado.</p>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="tech-badge border-emerald-500/40 text-emerald-400 font-bold">Kotlin (Android Nativo)</span>
+            <span class="tech-badge">Angular</span>
+            <span class="tech-badge">TypeScript</span>
+            <span class="tech-badge">HTML5 / CSS3 Moderno</span>
+            <span class="tech-badge">Responsive Design</span>
+          </div>
+        </div>
+
+        <!-- Databases & Caching -->
+        <div class="p-6 rounded-xl bg-[#111827] border border-[#1e293b] space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-white">Databases &amp; Caching</h3>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-500/10 text-slate-300 border border-slate-500/20">STORAGE &amp; SPEED</span>
+          </div>
+          <p class="text-xs text-[#94a3b8]">Modelos relacionales con ACID compliance, particionamiento, índices optimizados y capas ultra rápidas en memoria.</p>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="tech-badge">PostgreSQL</span>
+            <span class="tech-badge">MariaDB</span>
+            <span class="tech-badge">Redis</span>
+            <span class="tech-badge">Query Tuning</span>
+            <span class="tech-badge">Connection Pooling</span>
+          </div>
+        </div>
+
+        <!-- DevOps, Cloud & AI-Assisted Workflows -->
+        <div class="p-6 rounded-xl bg-[#111827] border border-[#1e293b] space-y-4 lg:col-span-2">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-white">DevOps, Cloud &amp; AI-Assisted Workflows</h3>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">INFRASTRUCTURE &amp; DELIVERY</span>
+          </div>
+          <p class="text-xs text-[#94a3b8]">Estandarización de entornos mediante contenedores, tuberías de CI/CD automatizadas e integración de herramientas de IA asistida para potenciar la productividad y cobertura del equipo.</p>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="tech-badge">Docker</span>
+            <span class="tech-badge">Kubernetes</span>
+            <span class="tech-badge">CI/CD Pipelines</span>
+            <span class="tech-badge border-[#38bdf8]/40 text-[#38bdf8] font-bold">OpenCode (AI-Assisted Dev)</span>
+            <span class="tech-badge">Linux Server Hardening</span>
+          </div>
+        </div>
+
+        <!-- ERP & Soluciones Empresariales -->
+        <div class="p-6 rounded-xl bg-[#111827] border border-[#1e293b] space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base font-bold text-white">ERP &amp; Soluciones Empresariales</h3>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-500/10 text-amber-400 border border-amber-500/20">ENTERPRISE CORE</span>
+          </div>
+          <p class="text-xs text-[#94a3b8]">Personalización profunda de flujos contables, localización impositiva y automatización de reportes corporativos en Odoo.</p>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="tech-badge">Odoo (v14 – v19)</span>
+            <span class="tech-badge">Python ORM</span>
+            <span class="tech-badge">QWeb PDF Engine</span>
+            <span class="tech-badge">Retenciones Fiscales</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyectos Destacados (#proyectos) -->
+  <section id="proyectos" class="py-24 border-b border-[#1e293b]/60">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="mb-12">
+        <div class="text-[#38bdf8] font-mono text-xs uppercase tracking-wider mb-2">[ 03. CASOS DE ÉXITO ]</div>
+        <h2 class="text-3xl font-extrabold text-white">Proyectos Destacados</h2>
+        <p class="text-sm text-[#94a3b8] mt-2">Implementaciones críticas en producción que abarcan fintech transaccional, automatización empresarial y proyectos open source.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Proyecto 1 -->
+        <article class="p-7 rounded-2xl bg-[#111827] border border-[#1e293b] flex flex-col justify-between hover:border-[#38bdf8]/40 transition-colors">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono mb-3">
+              <span class="px-2.5 py-0.5 rounded-full bg-red-500/10 text-red-400 border border-red-500/20 font-bold">● CRÍTICO / FINTECH POS</span>
+              <span class="text-[#64748b]">Credicard C.A</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Plataforma de Pago de Servicios en Puntos de Venta (POS)</h3>
+            <p class="text-xs text-[#94a3b8] leading-relaxed mb-4">
+              Diseño e implementación de arquitectura backend en <strong>Node.js/Express</strong> para dar soporte a terminales móviles Android (Kotlin), permitiendo pagos de telefonía, internet y TV. Integra múltiples proveedores externos con respuestas heterogéneas mediante normalización estricta de esquemas y conciliación a prueba de desconexiones.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="tech-badge">Node.js</span>
+              <span class="tech-badge">Express</span>
+              <span class="tech-badge text-emerald-400">Kotlin POS</span>
+              <span class="tech-badge">PostgreSQL</span>
+              <span class="tech-badge">Multi-Provider</span>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-[#1e293b] flex items-center justify-between text-xs font-mono text-[#64748b]">
+            <span class="text-emerald-400 flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              En Producción Masiva
+            </span>
+            <span>Terminal Smart POS</span>
+          </div>
+        </article>
+
+        <!-- Proyecto 2 -->
+        <article class="p-7 rounded-2xl bg-[#111827] border border-[#1e293b] flex flex-col justify-between hover:border-[#38bdf8]/40 transition-colors">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono mb-3">
+              <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-bold">● TRANSACCIONAL / MOVILIDAD</span>
+              <span class="text-[#64748b]">Credicard C.A</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Plataforma de Pago de Combustible en Estaciones de Servicio</h3>
+            <p class="text-xs text-[#94a3b8] leading-relaxed mb-4">
+              Ecosistema backend conectado a terminales móviles en campo para la cobranza ágil de combustible. Diseñado para tolerar picos intensos de tráfico concurrente, sincronizar inventario de litraje en milisegundos y evitar duplicidad de cobros con tokens criptográficos de un solo uso.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="tech-badge">Node.js</span>
+              <span class="tech-badge">Express</span>
+              <span class="tech-badge text-emerald-400">Kotlin Android</span>
+              <span class="tech-badge">MariaDB</span>
+              <span class="tech-badge">Idempotencia</span>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-[#1e293b] flex items-center justify-between text-xs font-mono text-[#64748b]">
+            <span class="text-emerald-400 flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              Sub-second Auth
+            </span>
+            <span>POS Fleet Rollout</span>
+          </div>
+        </article>
+
+        <!-- Proyecto 3 -->
+        <article class="p-7 rounded-2xl bg-[#111827] border border-[#1e293b] flex flex-col justify-between hover:border-[#38bdf8]/40 transition-colors">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono mb-3">
+              <span class="px-2.5 py-0.5 rounded-full bg-blue-500/10 text-[#38bdf8] border border-blue-500/20 font-bold">● AUTOMATIZACIÓN CRÍTICA</span>
+              <span class="text-emerald-400 font-bold">-60 min diarios</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Sistema Automatizado de Tasas de Cambio (BCV)</h3>
+            <p class="text-xs text-[#94a3b8] leading-relaxed mb-4">
+              Plataforma fullstack compuesta por scraper/extractor en <strong>Python</strong>, backend en <strong>Node.js</strong> y dashboard administrativo en <strong>Angular</strong>. Automatiza la recolección, validación y propagación auditada de tasas oficiales a más de 10 sistemas satélite eliminando el error humano.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="tech-badge">Angular</span>
+              <span class="tech-badge">Node.js</span>
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Web Scraping</span>
+              <span class="tech-badge">Audit Log</span>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-[#1e293b] flex items-center justify-between text-xs font-mono text-[#64748b]">
+            <span>⚡ 10 Sistemas Abastecidos</span>
+            <span>Fullstack Automation</span>
+          </div>
+        </article>
+
+        <!-- Proyecto 4 -->
+        <article class="p-7 rounded-2xl bg-[#111827] border border-[#1e293b] flex flex-col justify-between hover:border-[#38bdf8]/40 transition-colors">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono mb-3">
+              <span class="px-2.5 py-0.5 rounded-full bg-purple-500/10 text-purple-400 border border-purple-500/20 font-bold">● ANDROID NATIVO</span>
+              <span class="text-[#64748b]">Mobile Architecture</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">App Móvil de Finanzas Personales</h3>
+            <p class="text-xs text-[#94a3b8] leading-relaxed mb-4">
+              Aplicación nativa Android desarrollada en <strong>Kotlin</strong> implementando principios de <strong>Clean Architecture (MVVM)</strong>. Proporciona administración analítica de gastos, presupuestos dinámicos, persistencia local reactiva con SQLite/Room y visualización estadística de balances.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="tech-badge text-emerald-400">Kotlin</span>
+              <span class="tech-badge">Android SDK</span>
+              <span class="tech-badge">Clean Architecture</span>
+              <span class="tech-badge">MVVM</span>
+              <span class="tech-badge">SQLite / Room</span>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-[#1e293b] flex items-center justify-between text-xs font-mono text-[#64748b]">
+            <span class="text-purple-400">📱 100% Offline-First</span>
+            <span>Clean Code Spec</span>
+          </div>
+        </article>
+
+        <!-- Proyecto 5 -->
+        <article class="p-7 rounded-2xl bg-[#111827] border border-[#1e293b] flex flex-col justify-between hover:border-[#38bdf8]/40 transition-colors">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono mb-3">
+              <span class="px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20 font-bold">● ERP / FREELANCE</span>
+              <span class="text-[#64748b]">Caribe / RD</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Módulos y Reportes Fiscales/Comerciales en Odoo 19</h3>
+            <p class="text-xs text-[#94a3b8] leading-relaxed mb-4">
+              Creación modular en Odoo 19 (Python ORM &amp; QWeb) para emisión legal de cartas de retención impositiva a proveedores acorde a la normativa de República Dominicana. Rediseño pixel-perfect de comprobantes, cotizaciones y notas de entrega corporativas.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="tech-badge">Odoo 19</span>
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">QWeb XML</span>
+              <span class="tech-badge">PDF Engine</span>
+              <span class="tech-badge text-amber-400">Fiscal RD</span>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-[#1e293b] flex items-center justify-between text-xs font-mono text-[#64748b]">
+            <span>⚖️ Cumplimiento Legal</span>
+            <span>Custom Addons</span>
+          </div>
+        </article>
+
+        <!-- Proyecto 6 -->
+        <article class="p-7 rounded-2xl bg-[#111827] border border-[#1e293b] flex flex-col justify-between hover:border-[#38bdf8]/40 transition-colors">
+          <div>
+            <div class="flex items-center justify-between text-xs font-mono mb-3">
+              <span class="px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-[#38bdf8] border border-cyan-500/20 font-bold">● OPEN SOURCE / GITHUB</span>
+              <span class="text-[#64748b]">Public Codebases</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Inscripción Universitaria &amp; ETL Analytics</h3>
+            <p class="text-xs text-[#94a3b8] leading-relaxed mb-4">
+              Dos repositorios públicos de referencia: arquitectura contenerizada para gestión de cupos estudiantiles (<a href="https://github.com/MoiSira/UnexpoIncrip" target="_blank" rel="noopener noreferrer" class="text-[#38bdf8] hover:underline font-mono">UnexpoIncrip</a> en Node.js/Docker) y pipeline ETL en Python para recolección, transformación y análisis de sentimientos sobre fuentes no estructuradas (<a href="https://github.com/MoiSira/DATA_EXTRACTION" target="_blank" rel="noopener noreferrer" class="text-[#38bdf8] hover:underline font-mono">DATA_EXTRACTION</a>).
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="tech-badge">Docker</span>
+              <span class="tech-badge">Node.js</span>
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">ETL Pipeline</span>
+              <span class="tech-badge">PostgreSQL</span>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-[#1e293b] flex items-center justify-between text-xs font-mono">
+            <a href="https://github.com/MoiSira/UnexpoIncrip" target="_blank" rel="noopener noreferrer" class="text-[#38bdf8] hover:underline flex items-center gap-1">
+              ↗ UnexpoIncrip
+            </a>
+            <a href="https://github.com/MoiSira/DATA_EXTRACTION" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline flex items-center gap-1">
+              ↗ DATA_EXTRACTION
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experiencia Laboral & Formación (#experiencia) -->
+  <section id="experiencia" class="py-24 border-b border-[#1e293b]/60">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="mb-12">
+        <div class="text-[#38bdf8] font-mono text-xs uppercase tracking-wider mb-2">[ 04. TRAYECTORIA PROFESIONAL ]</div>
+        <h2 class="text-3xl font-extrabold text-white">Experiencia Laboral &amp; Formación</h2>
+        <p class="text-sm text-[#94a3b8] mt-2">Evolución comprobada asumiendo progresivamente mayores niveles de responsabilidad técnica, diseño de sistemas y liderazgo.</p>
+      </div>
+
+      <!-- Timeline -->
+      <div class="relative border-l border-[#1e293b] ml-4 sm:ml-6 space-y-12">
+        <!-- 1 -->
+        <div class="relative pl-8 sm:pl-10 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#38bdf8] border-4 border-[#0b0f19]"></div>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+            <h3 class="text-lg font-bold text-white">
+              Especialista en TI / Fullstack &amp; Referente Técnico <span class="text-[#38bdf8]">→ Consorcio Credicard C.A</span>
+            </h3>
+            <span class="text-xs font-mono px-2.5 py-1 rounded bg-[#111827] border border-[#38bdf8]/30 text-[#38bdf8]">May 2024 – Actualidad</span>
+          </div>
+          <ul class="list-disc list-inside text-xs sm:text-sm text-[#94a3b8] space-y-1.5 leading-relaxed mt-3">
+            <li>Liderazgo técnico en desarrollo backend Node.js y aplicaciones Android nativas Kotlin para terminales POS.</li>
+            <li>Revisión de arquitectura, definición de contratos API, estándares de seguridad y tutoría a desarrolladores junior/mid.</li>
+            <li>Gestión de despliegues y resolución de incidencias en sistemas transaccionales con requerimientos de alta disponibilidad.</li>
           </ul>
         </div>
-      </div>
-    </nav>
 
-    <div class="bg home" id="intro"></div>
-    <div class="bg-text container">
-      <h1>Bienvenido, mi nombre es <u class="my-name">Moisés Sira</u></h1>
-      <p>
-        Quiero compartir con ustedes mi apasionante viaje en el desarrollo backend,
-        donde he aprovechado al máximo mis habilidades en Python y JavaScript para crear
-        soluciones robustas y eficientes.
-      </p>
-    </div>
-
-    <div class="am" id="am">
-      <div class="container">
-        <div class="row">
-          <div class="col-4">
-            <img src="./images/my-photo.jpg" alt="" class="img-fluid" width="250px" >
+        <!-- 2 -->
+        <div class="relative pl-8 sm:pl-10 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-500 border-4 border-[#0b0f19]"></div>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+            <h3 class="text-lg font-bold text-white">
+              Pasante de Desarrollo <span class="text-slate-400">🏢 Consorcio Credicard C.A</span>
+            </h3>
+            <span class="text-xs font-mono px-2.5 py-1 rounded bg-[#111827] border border-[#1e293b] text-[#94a3b8]">Ene 2024 – Abr 2024</span>
           </div>
-          <div class="cb col-md">
-            <h2>Sobre mi</h2>
-            <p class="card-text">
-              ¡Saludos! Como apasionado desarrollador junior, he tenido el privilegio de sumergirme en
-              el emocionante mundo del backend. Mi enfoque se ha centrado en explorar y aplicar mis
-              habilidades en tecnologías clave como Python y JavaScript, así como en el manejo de bases de
-              datos MySQL y PostgreSQL. Además, he dado mis primeros pasos en el fascinante entorno de Docker.
-            </p>
+          <p class="text-xs sm:text-sm text-[#94a3b8] mt-2">
+            Desarrollo de módulos auxiliares, endpoints REST y scripts de integración de datos para pasarelas transaccionales.
+          </p>
+        </div>
+
+        <!-- 3 -->
+        <div class="relative pl-8 sm:pl-10 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-500 border-4 border-[#0b0f19]"></div>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+            <h3 class="text-lg font-bold text-white">
+              Analista de Sistemas <span class="text-slate-400">🏢 Eurobuilding Hotel &amp; Suites Caracas</span>
+            </h3>
+            <span class="text-xs font-mono px-2.5 py-1 rounded bg-[#111827] border border-[#1e293b] text-[#94a3b8]">Sep 2023 – Ene 2024</span>
           </div>
+          <p class="text-xs sm:text-sm text-[#94a3b8] mt-2">
+            Soporte analítico, mantenimiento de infraestructura de bases de datos internas y optimización de flujos operativos hoteleros.
+          </p>
+        </div>
+
+        <!-- 4 -->
+        <div class="relative pl-8 sm:pl-10 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-500 border-4 border-[#0b0f19]"></div>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+            <h3 class="text-lg font-bold text-white">
+              Analista de Sistemas <span class="text-slate-400">🏛️ Sunacrip VE</span>
+            </h3>
+            <span class="text-xs font-mono px-2.5 py-1 rounded bg-[#111827] border border-[#1e293b] text-[#94a3b8]">Oct 2022 – Mar 2023</span>
+          </div>
+          <p class="text-xs sm:text-sm text-[#94a3b8] mt-2">
+            Auditoría de integridad de plataformas digitales, modelado de requerimientos técnicos y control operativo de sistemas.
+          </p>
+        </div>
+
+        <!-- 5 -->
+        <div class="relative pl-8 sm:pl-10 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-500 border-4 border-[#0b0f19]"></div>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+            <h3 class="text-lg font-bold text-white">
+              Desarrollador Odoo <span class="text-slate-400">⚙️ TecnoRed</span>
+            </h3>
+            <span class="text-xs font-mono px-2.5 py-1 rounded bg-[#111827] border border-[#1e293b] text-[#94a3b8]">Mar 2022 – Feb 2023</span>
+          </div>
+          <p class="text-xs sm:text-sm text-[#94a3b8] mt-2">
+            Implementación de addons a medida en Python, personalización de vistas XML y generación de plantillas de facturación electrónica.
+          </p>
+        </div>
+
+        <!-- 6 Educación -->
+        <div class="relative pl-8 sm:pl-10 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-400 border-4 border-[#0b0f19]"></div>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+            <h3 class="text-lg font-bold text-white">
+              Ingeniero de Sistemas <span class="text-emerald-400">🎓 Universidad Nacional Experimental Politécnica (UNEXPO)</span>
+            </h3>
+            <span class="text-xs font-mono px-2.5 py-1 rounded bg-[#111827] border border-emerald-500/30 text-emerald-400">2016 – 2024 • Graduado</span>
+          </div>
+          <p class="text-xs sm:text-sm text-[#94a3b8] mt-2">
+            Formación rigurosa en ingeniería de software, arquitectura de computadores, bases de datos relacionales, cálculo numérico e investigación de operaciones.
+          </p>
         </div>
       </div>
     </div>
+  </section>
 
-    <h2 id="proyectos">Proyectos</h2>
-    <section class="container custom-section">
-      <div class="row">
-        <div class="col-md" data-aos="fade-up" data-aos-duration="1000" data-aos-offset="300">
-          <img src="./images/Bequant.jpg" alt="" class="img-fluid">
+  <!-- Contacto & Footer (#contacto) -->
+  <section id="contacto" class="py-24 bg-[#0a0e17]">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <div class="p-8 sm:p-12 rounded-3xl bg-[#111827] border border-[#1e293b] shadow-2xl relative overflow-hidden">
+        <div class="absolute -top-24 -left-24 w-48 h-48 rounded-full bg-[#38bdf8]/10 blur-3xl"></div>
+        <div class="absolute -bottom-24 -right-24 w-48 h-48 rounded-full bg-[#10b981]/10 blur-3xl"></div>
+
+        <span class="text-xs font-mono uppercase tracking-widest text-[#38bdf8] mb-3 inline-block">
+          INICIAR CONTACTO DIRECTO
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">
+          ¿Buscas un Fullstack Developer o Tech Lead para tu equipo o proyecto?
+        </h2>
+        <p class="text-sm text-[#94a3b8] max-w-xl mx-auto mb-8 leading-relaxed">
+          Disponibilidad para retos de alto impacto técnico, consultoría de arquitectura en sistemas de pago, o roles de liderazgo en equipos remotos globales.
+        </p>
+
+        <!-- Email copy interactive -->
+        <div class="flex flex-wrap items-center justify-center gap-3 mb-8">
+          <div class="px-5 py-3 rounded-lg bg-[#0b0f19] border border-[#1e293b] font-mono text-sm text-[#38bdf8] flex items-center gap-2">
+            <span>&gt;</span>
+            <span id="emailText">msira2709.dev@gmail.com</span>
+          </div>
+          <button id="copyBtn" onclick="copyEmail()" class="px-5 py-3 rounded-lg bg-[#38bdf8] text-[#0b0f19] font-bold text-sm hover:bg-[#38bdf8]/90 transition-all flex items-center gap-2 shadow-lg shadow-[#38bdf8]/20">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/></svg>
+            <span id="copyBtnText">Copiar Email</span>
+          </button>
         </div>
-        <div class="cb col-md">
-          <h3>Integración de Bequant a Odoo15</h3>
-          <p class="card-text">
-            En mi trayectoria como desarrollador, he tenido la oportunidad de colaborar
-            en un proyecto clave junto a un compañero, que involucró la integración de la
-            plataforma Bequant en el popular framework de Python "Odoo" en la version 15. Nuestro objetivo era
-            brindar a la empresa Tecnored una solución eficiente para gestionar y optimizar
-            el ancho de banda de sus clientes a través de Odoo.
-          </p>
-          <a href="https://www.linkedin.com/company/tecno-red-soluciones-14-c-a/mycompany/" target="_blank" style="text-decoration:none"><i class="fa fa-linkedin"></i> TecnoRed</a>
+
+        <div class="flex items-center justify-center gap-6 pt-4 border-t border-[#1e293b]/70 font-mono text-xs">
+          <a href="https://www.linkedin.com/in/moisés-sira" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-[#38bdf8] flex items-center gap-1.5 transition-colors">
+            ↗ Conectar en LinkedIn
+          </a>
+          <a href="https://github.com/MoiSira" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white flex items-center gap-1.5 transition-colors">
+            ↗ Explorar GitHub
+          </a>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="container custom-section">
-      <div class="row">
-        <div class="cb col-md">
-          <h3>Gestión de inventario de biblioteca con Odoo15</h3>
-          <p class="card-text">
-            En mi travesía como desarrollador para la empresa TecnoRed, tambien he tenido la oportunidad
-            de colaborar en un proyecto esencial: la creación de un módulo personalizado en Odoo versión 15
-            para gestionar el inventario de una biblioteca. Este proyecto fue realizado para permitir
-            optimizar el control de entradas, almacenamiento y préstamos de libros.
-          </p>
-          <a href="https://www.linkedin.com/company/tecno-red-soluciones-14-c-a/mycompany/" target="_blank" style="text-decoration:none"><i class="fa fa-linkedin"></i> TecnoRed</a>
-        </div>
-        <div class="col-md" data-aos="fade-left" data-aos-duration="1000" data-aos-offset="300">
-          <img src="./images/ssp086.jpg" alt="" class="img-fluid">
-        </div>
+  <!-- Global Footer -->
+  <footer class="py-8 bg-[#070a10] border-t border-[#1e293b]/50 text-xs font-mono text-[#64748b]">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2 text-[#10b981]">
+        <span class="w-2 h-2 rounded-full bg-[#10b981]"></span>
+        <span>SYSTEM: ONLINE • AVAILABLE FOR LEADERSHIP</span>
       </div>
-    </section>
-
-    <section class="container custom-section">
-      <div class="row">
-        <div class="col-md" data-aos="fade-right" data-aos-duration="1000" data-aos-offset="300">
-          <img src="./images/twitter-python-logos.jpg" alt="" class="img-fluid">
-        </div>
-        <div class="cb col-md">
-          <h3>Procesamiento de Datos de Twitter y Análisis de Sentimientos mediante ETL</h3>
-          <p class="card-text">
-            En este proyecto, abordé un emocionante desafío que involucraba el ciclo completo
-            de Extracción, Transformación y Carga (ETL) de datos de Twitter para realizar un
-            análisis profundo del sentimiento implícito en cada tweet. Mi objetivo era aprovechar
-            la potencia de Python y PostgreSQL para extraer datos, almacenarlos y luego aplicar
-            técnicas avanzadas de Procesamiento de Lenguaje Natural (NLP) para desentrañar
-            el tono emocional de los mensajes.
-          </p>
-          <a href="https://github.com/Msira270997/DATA_EXTRACTION" target="_blank" style="text-decoration:none"><i class="fa fa-github"></i> Ver en Github</a>
-        </div>
+      <div>
+        © 2026 Moisés Sira • Construido con HTML &amp; CSS • Desplegado en GitHub Pages
       </div>
-    </section>
-
-    <section class="container custom-section">
-      <div class="row">
-        <div class="cb col-md">
-          <h3>Proceso de Inscripción Universitaria con Node.js, Express y Docker</h3>
-          <p class="card-text">
-            Este proyecto es uno de mis favoritos, ya que tuve el privilegio de diseñar y desarrollar
-            un sistema de inscripción universitaria utilizando tecnologías de vanguardia. Mi enfoque se centró en
-            aprovechar las capacidades de Node.js y el framework Express para
-            crear una experiencia de inscripción fluida. Además, utilicé Docker para implementar una
-            arquitectura de contenedores que mejoró la eficiencia y escalabilidad del sistema.
-          </p>
-          <a href="https://github.com/Msira270997/UnexpoIncrip" target="_blank" style="text-decoration:none"><i class="fa fa-github"></i> Ver en Github</a>
-        </div>
-        <div class="col-md" data-aos="fade-down" data-aos-duration="1000" data-aos-offset="300">
-          <img src="./images/node-docker.png" alt="" class="img-fluid">
-        </div>
+      <div class="flex items-center gap-4">
+        <a href="https://github.com/MoiSira" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300">GitHub</a>
+        <a href="https://www.linkedin.com/in/moises-sira" target="_blank" rel="noopener noreferrer" class="hover:text-slate-300">LinkedIn</a>
+        <a href="mailto:msira2709.dev@gmail.com" class="hover:text-slate-300">Email</a>
+        <a href="#" class="p-1 rounded bg-[#111827] text-slate-400 hover:text-[#38bdf8]">↑</a>
       </div>
-    </section>
+    </div>
+  </footer>
 
-    <footer>
-      <div class="container" id="contacto">
-        <p>Moisés Sira</p>
-        <p>Backend Developer</p>
-        <p>msira2709.dev@gmail.com</p>
-        <div>
-          <a href="https://www.linkedin.com/in/mois%C3%A9s-sira-126a13213/" target="_blank" style="text-decoration:none"><i class="fa fa-linkedin"></i></a>
-        </div>
-      </div>
-    </footer>
-
-    <script>
-      AOS.init();
-    </script>
-
-  </body>
+  <!-- Script para interactividad de copiado -->
+  <script>
+    function copyEmail() {
+      const email = document.getElementById('emailText').innerText;
+      navigator.clipboard.writeText(email).then(() => {
+        const btnText = document.getElementById('copyBtnText');
+        const original = btnText.innerText;
+        btnText.innerText = '¡Copiado!';
+        setTimeout(() => {
+          btnText.innerText = original;
+        }, 2000);
+      });
+    }
+  </script>
+</body>
 </html>
+
+/* ========================================================
+   Portfolio Moisés Sira — Custom Stylesheet & Utility Tags
+   ======================================================== */
